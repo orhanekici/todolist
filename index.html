@@ -16,6 +16,13 @@
   </form>
   <ul id="todoList"></ul>
 
-  <a href="https://google.com" id="googleLink">google'a gider</a>
+  <dialog id="todoUpdateDialog">
+    <h4>Güncelleme</h4>
+    <form method="dialog" id="todoUpdateForm">
+      <input required name="task" id="taskUpdateInput" placeholder="Yapılacak iş">
+      <button>✅</button>
+      <button id="dialogCancelBtn" type="button">✖️</button>
+    </form>
+  </dialog>
 </body>
 </html>

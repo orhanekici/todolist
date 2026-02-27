@@ -1,9 +1,39 @@
-/* #todoList {
+#todoList {
   list-style: none;
   padding-left: 0;
+  width: 400px;
+  
+  li {
+    padding-block: 5px;
+    border-bottom: 1px solid darkgrey;
+    display: flex;
+    gap: 5px;
+    align-items: start;
 
-  li:has(:checked) {
+    &:last-child {
+      border-bottom: 0;
+    }
+
+    label {
+      flex-grow: 1;
+    }
+
+    button {
+      visibility: hidden;
+      font-size: 10px;
+    }
+
+    &:hover button {
+      visibility: visible;
+    }
+  }
+
+  li:has(:checked) label {
     text-decoration: line-through;
+  }
+
+  li input {
+    vertical-align: middle;
   }
 }
 
@@ -13,4 +43,17 @@
 
 .hidden {
   display: none !important;
-} */
+}
+
+dialog::backdrop {
+  background-color: rgba(0, 0, 0, 0.4);
+}
+
+#todoUpdateForm {
+  display: flex;
+  gap: 5px;
+  width: 300px;
+  input {
+    flex-grow: 1;
+  }
+}
